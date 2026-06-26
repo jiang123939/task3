@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu (或 faiss-gpu)
+rank-bm25
+chromadb 或 qdrant-client  # 向量库可选
+pydantic
+openai  # 如果使用 OpenAI 接口，或使用 openrouter
+python-dotenv
+transformers  # 用于 reranker（cross-encoder）
+datasets  # 若使用公开数据集
+pytest    # 测试
